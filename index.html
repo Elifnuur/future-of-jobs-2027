@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="tr" data-lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>İşlerin Geleceği 2027</title>
+<meta name="description" content="WEF Future of Jobs Report 2027'nin Türkçe ve İngilizce, görselleştirilmiş okuma rehberi.">
+<script>
+(function(){var h=(location.hash||'').slice(1),l=null;if(h==='en'||h==='tr')l=h;if(!l){try{l=localStorage.getItem('foj-lang')}catch(e){}}if(!l)l=((navigator.language||'').toLowerCase().indexOf('tr')===0)?'tr':'en';document.documentElement.dataset.lang=l;document.documentElement.lang=l;var t=null;try{t=localStorage.getItem('foj-theme')}catch(e){}document.documentElement.dataset.theme=(t==='dark')?'dark':'light';})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE  work: an independent reading guide to a flagship report; exact, calm, made to be shared with students and managers
+   IDEA   the report's own printed form: a bold colour cover, chapter openers with page references, finding-first headings, ruled data panels
+   PICTURE today's 1.48bn covered jobs as a grid of squares on the cover; inside, true charts drawn as ruled HTML rows
+   COLOUR white / ink, ultramarine cover and growth marks, coral for decline, teal for climate, violet for demography
+   TYPE   Source Serif 4 for headings, Inter for text and figures
+   LAYOUT cover band (title + byline left, grid right), sticky chapter bar, then wide chapters with two-column figure rows; one column on phones */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c0d16);--ink:light-dark(#121218,#ecebf4);--mute:light-dark(#5c5b68,#a3a2b6);--line:light-dark(#e3e3ec,#262839);--soft:light-dark(#f5f6fa,#141523);--blue:light-dark(#2337d9,#8e9bff);--cover:light-dark(#1a2bc4,#141b6b);--red:light-dark(#d9432f,#ff8270);--teal:light-dark(#0b8f7f,#46d2bd);--violet:light-dark(#6d45e6,#a88cff);--ochre:light-dark(#b0741c,#e3ab55);--pink:light-dark(#c23a7e,#f283bb);--grey:light-dark(#c6c6d2,#62647e);--field:light-dark(#eef0ff,#161a3a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+html[data-lang=tr] .en,html[data-lang=en] .tr{display:none!important}
+h1,h2,h3,h4{font-family:"Source Serif 4",Georgia,serif;font-weight:700;letter-spacing:-.015em;line-height:1.1;text-wrap:balance;margin:0}
+p{margin:12px 0;max-width:70ch}.mute{color:var(--mute)}.small{font-size:14.5px}
+.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1200px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--cover);color:#fff;padding:12px max(5vw,16px)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{font:600 14px Inter;opacity:.9}
+.seg{display:inline-flex;border:1.5px solid rgba(255,255,255,.55);border-radius:999px;overflow:hidden}
+.seg button{font:700 13.5px Inter;background:none;color:#fff;border:0;padding:0 16px;min-height:40px;cursor:pointer}
+.seg button[aria-pressed=true]{background:#fff;color:var(--cover)}
+.seg button:focus-visible{outline:2px solid #fff;outline-offset:-4px}
+.ctl{display:flex;gap:10px;align-items:center}
+.thm{display:inline-flex;align-items:center;gap:7px;font:700 13.5px Inter;background:none;color:#fff;border:1.5px solid rgba(255,255,255,.55);border-radius:999px;padding:0 14px;min-height:40px;cursor:pointer}
+.thm:hover{background:rgba(255,255,255,.12)}.thm:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.thm svg{width:16px;height:16px}
+.cover{background:var(--cover);color:#fff;padding-top:clamp(20px,4vw,48px)}
+.cv{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.kicker{font-size:15px;opacity:.85;margin-bottom:14px}
+.cover h1{font-size:clamp(40px,6vw,72px);line-height:1;letter-spacing:-.025em}
+.sig{font:500 16px Inter;opacity:.68;margin:22px 0 0;letter-spacing:.01em}
+.cover .lede{font-size:clamp(17px,1.6vw,19px);opacity:.92;margin-top:18px}
+.by{display:flex;gap:12px;align-items:center;margin-top:24px;padding-top:18px;border-top:1px solid rgba(255,255,255,.25);font-size:14.5px}
+.by b{display:block;font-size:15.5px}
+.by a{color:#fff}
+.av{flex:none;width:44px;height:44px;border-radius:50%;background:#fff;color:var(--cover);display:grid;place-items:center;font:800 16px Inter}
+.waf{display:grid;grid-template-columns:repeat(17,minmax(0,1fr));gap:4px}
+.waf i{aspect-ratio:1;border-radius:2px;background:rgba(255,255,255,.22);display:block}
+.waf i.d{background:#ff8a78}.waf i.n{background:#fff}
+.wl{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:14px;font-size:13.5px;opacity:.92}
+.wl span{display:inline-flex;gap:7px;align-items:center}.wl i{width:12px;height:12px;border-radius:2px;display:inline-block}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:clamp(32px,4vw,52px);border-top:1px solid rgba(255,255,255,.25)}
+.stats div{padding:18px 18px 0 0}
+.stats b{display:block;font:800 clamp(28px,3.6vw,44px)/1 Inter;letter-spacing:-.03em}
+.stats div>span{display:block;font-size:14px;opacity:.85;margin-top:6px}
+.stats b span{font:inherit}
+@media(max-width:860px){.cv{grid-template-columns:minmax(0,1fr)}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<div class="top"><div class="wrap">
+  <span class="brand"><span class="tr">Future of Jobs Report 2027 · Okuma rehberi</span><span class="en">Future of Jobs Report 2027 · A reader's guide</span></span>
+  <span class="ctl"><button class="thm" id="thm" aria-label="Tema"><svg id="thm-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"></svg><span id="thm-t"></span></button><span class="seg" role="group" aria-label="Language"><button id="b-tr" data-l="tr">TR</button><button id="b-en" data-l="en">EN</button></span></span>
+</div></div>
+<header class="cover band" style="padding-top:28px">
+ <div class="wrap">
+  <div class="cv">
+   <div>
+    <div class="kicker"><span class="tr">Dünya Ekonomik Forumu raporunun bağımsız, görselleştirilmiş özeti</span><span class="en">An independent, visual summary of the World Economic Forum report</span></div>
+    <h1><span class="tr">İşlerin geleceği, 2027–2032</span><span class="en">The future of jobs, 2027–2032</span></h1>
+    <p class="lede"><span class="tr">345 sayfalık <i>Future of Jobs Report 2027</i>, dokuz bölümde: hangi güçler işleri değiştiriyor, hangi işler büyüyor, hangi beceriler öne çıkıyor, işverenler ne planlıyor ve bunların mühendisler için anlamı.</span><span class="en">The 345-page <i>Future of Jobs Report 2027</i> in nine chapters: the forces reshaping work, the jobs that grow and shrink, the skills that rise, what employers plan, and what it all means for engineers.</span></p>
+    <p class="sig">Elifnur Kaya</p>
+   </div>
+   <figure style="margin:0">
+    <div class="waf" id="waffle" role="img" aria-label="1.48bn jobs: 128m displaced, 217m created"></div>
+    <div class="wl">
+     <span><i style="background:rgba(255,255,255,.22)"></i><span class="tr">Bugünkü işler</span><span class="en">Jobs today</span></span>
+     <span><i style="background:#ff8a78"></i><span class="tr">Ortadan kalkacak</span><span class="en">To be displaced</span></span>
+     <span><i style="background:#fff"></i><span class="tr">Yeni oluşacak</span><span class="en">To be created</span></span>
+    </div>
+    <figcaption class="small" style="opacity:.8;margin-top:6px"><span class="tr">Her kare 10 milyon iş. Rapor 1,48 milyar işi kapsıyor (küresel istihdamın yaklaşık %48'i).</span><span class="en">Each square is 10 million jobs. The report covers 1.48 billion jobs (about 48% of global employment).</span></figcaption>
+   </figure>
+  </div>
+  <div class="stats">
+   <div><b>217 <span class="tr">mn</span><span class="en">m</span></b><span class="tr">yeni iş, 2032'ye kadar</span><span class="en">jobs created by 2032</span></div>
+   <div><b>128 <span class="tr">mn</span><span class="en">m</span></b><span class="tr">ortadan kalkan iş</span><span class="en">jobs displaced</span></div>
+   <div><b>+89 <span class="tr">mn</span><span class="en">m</span></b><span class="tr">net artış, istihdamın %6'sı</span><span class="en">net growth, 6% of employment</span></div>
+   <div><b><span class="tr">%40</span><span class="en">40%</span></b><span class="tr">temel becerilerde 5 yıllık değişim</span><span class="en">of core skills change in 5 years</span></div>
+  </div>
+ </div>
+</header>
+
+<style>
+.nav{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-in{max-width:1240px;margin:0 auto;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;padding:0 max(3vw,10px)}
+.nav-in::-webkit-scrollbar{display:none}
+.nav button{flex:none;font:600 14px Inter;color:var(--mute);background:none;border:0;padding:0 12px;min-height:48px;cursor:pointer;border-bottom:2px solid transparent}
+.nav button.on{color:var(--ink);border-bottom-color:var(--blue)}
+.nav button:focus-visible{outline:2px solid var(--blue);outline-offset:-3px}
+.bar{height:3px;background:var(--blue);width:0}
+</style>
+<nav class="nav" aria-label="Chapters"><div class="nav-in" id="nav"></div><div class="bar" id="bar"></div></nav>
+
+<style>
+.ch{border-bottom:1px solid var(--line)}
+.ch-h{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:clamp(16px,3vw,40px);margin-bottom:clamp(18px,2.5vw,30px)}
+.ch-n{font-size:14px;color:var(--mute);padding-top:10px;border-top:3px solid var(--blue)}
+.ch-n b{display:block;font:700 15px Inter;color:var(--blue);margin-bottom:2px}
+.ch h2{font-size:clamp(30px,3.8vw,46px)}
+.take{font-size:clamp(17px,1.6vw,19px);margin-top:14px;max-width:62ch}
+@media(max-width:780px){.ch-h{grid-template-columns:minmax(0,1fr);gap:10px}}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(22px,3.5vw,52px);margin-top:26px}
+@media(max-width:820px){.grid2{grid-template-columns:minmax(0,1fr)}}
+.box{border-top:1px solid var(--ink);padding-top:14px}
+.box h3{font-size:21px;margin-bottom:4px}
+.cap{font-size:13.5px;color:var(--mute);margin:2px 0 12px}
+.src{font-size:13px;color:var(--mute);margin-top:10px}
+.call{background:var(--field);border-radius:10px;padding:16px 20px;margin-top:24px;max-width:920px}
+.call p{margin:0}
+.call.r{background:color-mix(in srgb,var(--red) 10%,var(--bg))}
+.bars{display:grid;gap:8px}
+.br{display:grid;grid-template-columns:minmax(0,14em) minmax(0,1fr) 4.4em;gap:12px;align-items:center;font-size:14.5px;line-height:1.25}
+.br .b{height:12px;border-radius:2px;background:var(--soft);position:relative;overflow:hidden;box-shadow:inset 0 0 0 1px var(--line)}
+.br .b i{position:absolute;left:0;top:0;bottom:0;background:var(--blue)}
+.br .v{text-align:right;font-variant-numeric:tabular-nums;font-weight:700;white-space:nowrap}
+.br.hl .t{font-weight:700}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:0 7px;border-radius:999px;margin-left:6px;white-space:nowrap;vertical-align:1px}
+.tag.p{background:color-mix(in srgb,var(--blue) 14%,var(--bg));color:var(--blue)}.tag.n{background:color-mix(in srgb,var(--red) 14%,var(--bg));color:var(--red)}
+@media(max-width:540px){.br{grid-template-columns:minmax(0,1fr) 4em;gap:4px 10px}.br .b{grid-column:1/-1;grid-row:2}}
+.leg{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13.5px;margin:4px 0 14px}
+.leg span{display:inline-flex;align-items:center;gap:6px}.leg i{width:11px;height:11px;border-radius:2px;display:inline-block}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:10px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:13.5px;border-bottom:1px solid var(--ink)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+@media(max-width:620px){table{font-size:14px}th,td{padding:8px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:3px 0}.stack td::before{content:attr(data-l);display:block;color:var(--mute);font-size:12.5px;font-weight:600}}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:20px 28px;margin:6px 0}
+.figs b{display:block;font:800 clamp(28px,3vw,38px)/1 Inter;letter-spacing:-.02em}
+.figs div>span{display:block;font-size:14px;color:var(--mute);margin-top:6px}
+.figs b span{font:inherit;color:inherit}
+.figs .u b{color:var(--blue)}.figs .d b{color:var(--red)}
+ul.l{padding-left:20px;max-width:70ch;margin:8px 0}ul.l li{margin:8px 0}
+.more{font:600 14px Inter;background:none;border:0;color:var(--blue);cursor:pointer;padding:8px 0;min-height:44px}
+.fig{position:relative;min-height:250px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:13px Inter;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+</style>
+
+<section class="band ch" id="ozet" data-tr="Özet" data-en="Summary">
+ <div class="wrap">
+  <div class="ch-h"><div class="ch-n"><b><span class="tr">Özet</span><span class="en">Summary</span></b><span class="tr">Rapor s. 6–8</span><span class="en">Report pp. 6–8</span></div>
+   <div><h2><span class="tr">Toplamda iş artıyor, ama altında büyük bir yer değiştirme var</span><span class="en">Jobs grow overall, but a large reshuffle sits underneath</span></h2>
+   <p class="take"><span class="tr">1.500'den fazla büyük işveren (24 milyonu aşkın çalışan, 28 sektör, 55 ekonomi) 2027–2032 dönemini anlatıyor. Ortaya çıkan tablo bir küçülme değil, bir dönüşüm.</span><span class="en">More than 1,500 large employers (over 24 million workers, 28 industries, 55 economies) describe 2027–2032. The picture is not contraction but transformation.</span></p></div></div>
+  <div class="grid2" style="margin-top:0">
+   <ul class="l">
+    <li><span class="tr"><b>Beş güç birlikte etki ediyor:</b> teknoloji, jeopolitik, demografi, makroekonomi, iklim ve enerji. İşverenlerin %63'ü en az üçünü birlikte hesaba katıyor.</span><span class="en"><b>Five forces act together:</b> technology, geopolitics, demographics, the macroeconomy, climate and energy. 63% of employers factor in at least three at once.</span></li>
+    <li><span class="tr"><b>Yapay zekâ en büyük dönüştürücü:</b> işverenlerin %60'ı onu seçiyor. Hem en çok iş yaratan hem en çok iş silen trend; net etkisi yalnızca +0,4 milyon.</span><span class="en"><b>AI is the biggest driver:</b> 60% of employers name it. It both creates and displaces the most jobs, for a net effect of just +0.4 million.</span></li>
+    <li><span class="tr"><b>Yüzdece en hızlı büyüyenler teknoloji rolleri</b>, sayıca en çok büyüyenler ise tarım, inşaat ve bakım gibi yüz yüze işler.</span><span class="en"><b>Tech roles grow fastest in percentage terms</b>, while in-person work such as farming, construction and care adds the most jobs.</span></li>
+    <li><span class="tr"><b>En hızlı erimesi beklenenler büro işleri;</b> web geliştiriciler ve yazılım test uzmanları da listede.</span><span class="en"><b>Clerical work is expected to shrink fastest;</b> web developers and software testers are on the list too.</span></li>
+   </ul>
+   <ul class="l">
+    <li><span class="tr"><b>Temel becerilerin %40'ı</b> beş yılda değişecek. Yapay zekâ okuryazarlığı artık 1 numara, ama ilk 10 becerinin 7'si teknik değil.</span><span class="en"><b>40% of core skills</b> will change within five years. AI literacy is now number one, yet 7 of the top 10 skills are non-technical.</span></li>
+    <li><span class="tr"><b>Eğitim açığı büyüyor:</b> 100 çalışandan 64'ünün eğitime ihtiyacı var, 14'ünün bunu alması beklenmiyor.</span><span class="en"><b>The training gap widens:</b> 64 in 100 workers need training; 14 are not expected to get it.</span></li>
+    <li><span class="tr"><b>Küçülen işlerden çıkış dar:</b> en benzer işlerin %44'ü de küçülüyor.</span><span class="en"><b>Exits from shrinking jobs are narrow:</b> 44% of their closest roles are shrinking too.</span></li>
+    <li><span class="tr"><b>İşverenler kadroyu değil işi değiştirecek:</b> %59'u işleri yeniden tasarlamayı planlıyor; diplomanın beceri ölçütü olarak önemi 2023'ten beri yarıya indi.</span><span class="en"><b>Employers will change work, not headcount:</b> 59% plan to redesign jobs; degrees as a skills signal have halved in relevance since 2023.</span></li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section class="band ch" id="gucler" data-tr="Güçler" data-en="Forces">
+ <div class="wrap">
+  <div class="ch-h"><div class="ch-n"><b><span class="tr">Bölüm 1</span><span class="en">Chapter 1</span></b><span class="tr">Rapor s. 10–21</span><span class="en">Report pp. 10–21</span></div>
+   <div><h2><span class="tr">Teknoloji rüzgâr gibi itiyor, jeopolitik fren yapıyor</span><span class="en">Technology is a tailwind, geopolitics a brake</span></h2>
+   <p class="take"><span class="tr">İşverenlere 2032'ye kadar kurumlarını en çok hangi trendlerin dönüştüreceği soruldu. Teknoloji trendleri neredeyse oybirliğiyle olumlu, jeopolitik ve makroekonomik trendler ise büyük ölçüde olumsuz görülüyor.</span><span class="en">Employers were asked which trends will transform their organisation most by 2032. Technology trends are seen as positive almost unanimously; geopolitical and macroeconomic ones mostly as negative.</span></p></div></div>
+  <div class="leg" id="famleg"></div>
+  <div class="bars" id="trends"></div>
+  <button class="more" id="trmore" aria-expanded="false"><span class="tr">Tüm 25 trendi göster</span><span class="en">Show all 25 trends</span></button>
+  <p class="cap"><span class="tr">Çubuk: trendi seçen işveren payı. Etiket: seçenlerin etkiyi olumlu ya da olumsuz bulan payı. Kaynak: Şekil 1.1 ve 1.2.</span><span class="en">Bar: share of employers selecting the trend. Tag: share of those who see its impact as positive or negative. Source: Figures 1.1 and 1.2.</span></p>
+  <div class="grid2">
+   <div class="box">
+    <h3><span class="tr">Algıdan güçlü iki etken</span><span class="en">Two forces stronger than they look</span></h3>
+    <p><span class="tr">Büyüyen genç nüfusu işverenlerin yalnızca %24'ü seçiyor, ama modelde en büyük net iş etkisi onda: +11,2 milyon. İklim ve enerji trendlerini seçenler %39; neredeyse hiç iş kaybettirmeden net 10,1 milyon iş getiriyorlar.</span><span class="en">Only 24% of employers pick growing youth populations, yet it carries the largest modelled net job effect: +11.2 million. 39% select a climate or energy trend, which adds a net 10.1 million jobs with almost no displacement.</span></p>
+    <p><span class="tr">Robotik dikkat çekici: dünyada fabrikalarda çalışan robot sayısı 2025'te 5 milyona ulaştı, kurulumların %59'u Çin'de.</span><span class="en">Robotics stands out: 5 million robots were operating in factories in 2025, and China accounted for 59% of installations.</span></p>
+   </div>
+   <div class="box">
+    <h3><span class="tr">2027'nin makro tablosu</span><span class="en">The 2027 backdrop</span></h3>
+    <table class="stack"><thead><tr><th><span class="tr">Gösterge</span><span class="en">Indicator</span></th><th class="n"><span class="tr">Değer</span><span class="en">Value</span></th></tr></thead><tbody id="macro"></tbody></table>
+    <p class="src"><span class="tr">IMF ve ILO tahminleri, raporun giriş bölümünden. Gelişmiş ekonomilerdeki "az işe alım, az işten çıkarma" dönemi özellikle yeni mezunları etkiliyor.</span><span class="en">IMF and ILO estimates, from the report's introduction. The "low-hire, low-fire" pattern in advanced economies weighs most on new entrants.</span></p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band ch" id="isler" data-tr="İşler" data-en="Jobs">
+ <div class="wrap">
+  <div class="ch-h"><div class="ch-n"><b><span class="tr">Bölüm 2</span><span class="en">Chapter 2</span></b><span class="tr">Rapor s. 22–33</span><span class="en">Report pp. 22–33</span></div>
+   <div><h2><span class="tr">Yüzde olarak teknoloji, sayı olarak saha işleri büyüyor</span><span class="en">Tech grows fastest in percent, frontline work grows most in number</span></h2>
+   <p class="take"><span class="tr">En hızlı büyüyen 15 rolün 10'u dijital ya da veri rolü. Ama bu roller küçük bir tabandan başlıyor; kişi sayısı olarak en büyük artış tarım, inşaat, sağlık ve gıdada.</span><span class="en">Ten of the 15 fastest-growing roles are digital or data roles. But they start from a small base; in absolute numbers the biggest gains are in farming, construction, health and food.</span></p></div></div>
+  <div class="grid2" style="margin-top:0">
+   <div class="box"><h3><span class="tr">En hızlı büyüyenler</span><span class="en">Fastest-growing roles</span></h3><p class="cap"><span class="tr">Net büyüme, mevcut istihdamın %'si</span><span class="en">Net growth, % of current employment</span></p><div class="bars" id="fastup"></div><p class="src"><span class="tr">İlk 15'i otonom ve elektrikli araç uzmanları, güneş enerjisi ve çevre mühendisleri tamamlıyor. Şekil 2.1.</span><span class="en">Autonomous and electric vehicle specialists, solar energy and environmental engineers complete the top 15. Figure 2.1.</span></p></div>
+   <div class="box"><h3><span class="tr">En hızlı küçülenler</span><span class="en">Fastest-declining roles</span></h3><p class="cap"><span class="tr">Net düşüş, mevcut istihdamın %'si</span><span class="en">Net decline, % of current employment</span></p><div class="bars" id="fastdn"></div><p class="src"><span class="tr">İdari asistanlar, muhasebe ve banka katipleri, müşteri hizmetleri, yönetici asistanları da ilk 15'te. Hepsinde ana etken üretken ve ajan tabanlı yapay zekâ. Şekil 2.1.</span><span class="en">Administrative assistants, accounting and bank clerks, customer service and executive assistants are also in the top 15. Generative and agentic AI is the main driver for all of them. Figure 2.1.</span></p></div>
+  </div>
+  <div class="grid2">
+   <div class="box"><h3><span class="tr">Sayıca en çok artanlar</span><span class="en">Largest gains in number</span></h3><p class="cap"><span class="tr">Milyon iş, 2027–2032</span><span class="en">Million jobs, 2027–2032</span></p><div class="bars" id="absup"></div><p class="src"><span class="tr">İlk 15 rol toplam 81 milyon iş ekliyor. Şekil 2.3.</span><span class="en">The top 15 roles add 81 million jobs in total. Figure 2.3.</span></p></div>
+   <div class="box"><h3><span class="tr">Hangi güç kaç iş yaratıyor, kaç iş siliyor</span><span class="en">Jobs created and displaced, by force</span></h3><p class="cap"><span class="tr">Milyon iş; sağdaki sayı net etki</span><span class="en">Million jobs; net effect on the right</span></p><div id="groups"></div>
+    <p class="src"><span class="tr">Kasiyerler tek başına 11 milyon iş kaybediyor; ilk 15 küçülen rolde toplam 31 milyon. Şekil 2.3 ve 2.5.</span><span class="en">Cashiers alone lose 11 million jobs; the top 15 declining roles lose 31 million in total. Figures 2.3 and 2.5.</span></p></div>
+  </div>
+  <div class="call"><p><span class="tr">Yapay zekâ tek başına <b>19 milyon iş yaratıp 18 milyon iş siliyor.</b> 2025 raporuna göre yapay zekâya atfedilen toplam iş hareketi neredeyse iki katına çıktı. Robotik ise 2025'te en büyük net iş silici sayılırken şimdi net yaklaşık 2 milyon iş ekliyor.</span><span class="en">AI alone is expected to <b>create 19 million jobs and displace 18 million.</b> The gross footprint employers attribute to AI has nearly doubled since the 2025 report. Robotics, the largest net displacer in 2025, now adds close to 2 million jobs on net.</span></p></div>
+ </div>
+</section>
+
+<section class="band ch" id="beceri" data-tr="Beceriler" data-en="Skills">
+ <div class="wrap">
+  <div class="ch-h"><div class="ch-n"><b><span class="tr">Bölüm 3</span><span class="en">Chapter 3</span></b><span class="tr">Rapor s. 34–56</span><span class="en">Report pp. 34–56</span></div>
+   <div><h2><span class="tr">Yapay zekâ becerileri zirvede, ama ilk 10'un 7'si insani</span><span class="en">AI skills top the list, but 7 of the top 10 are human</span></h2>
+   <p class="take"><span class="tr">İşverenler yapay zekâ okuryazarlığını ilk kez 1 numaralı temel beceri sayıyor. Yanında dayanıklılık, analitik düşünme, yaratıcılık, liderlik, merak ve iş birliği duruyor. İşverenler bu becerileri tek başına değil, bir arada istiyor.</span><span class="en">For the first time, employers rank AI literacy as the number one core skill. Next to it sit resilience, analytical thinking, creativity, leadership, curiosity and collaboration, wanted together rather than alone.</span></p></div></div>
+  <div class="leg" id="skleg"></div>
+  <div class="grid2" style="margin-top:0">
+   <div class="box"><h3><span class="tr">2027'nin temel becerileri</span><span class="en">Core skills in 2027</span></h3><p class="cap"><span class="tr">Beceriyi "temel" sayan işveren payı. Şekil 3.3</span><span class="en">Share of employers rating the skill as core. Figure 3.3</span></p><div class="bars" id="core"></div></div>
+   <div class="box"><h3><span class="tr">Beceri değişimi hızlı ama yatay</span><span class="en">Skill change: high, but levelling off</span></h3><p class="cap"><span class="tr">5 yıl içinde değişmesi beklenen temel beceri payı, anket yılına göre. Şekil 3.1</span><span class="en">Share of core skills expected to change within five years, by survey year. Figure 3.1</span></p>
+    <div class="fig" id="disrupt" role="img" aria-label="35% in 2016, 57% in 2020, 40% in 2027"></div>
+    <p class="small"><span class="tr">Eğitime ve yeniden görevlendirmeye çok yatırım yapan işverenler daha az kesinti bekliyor. Kenya'da (%55) en yüksek, Yunanistan'da (%28) en düşük.</span><span class="en">Employers who invest more in training and redeployment expect less disruption. It is highest in Kenya (55%) and lowest in Greece (28%).</span></p></div>
+  </div>
+  <div class="grid2">
+   <div class="box"><h3><span class="tr">2032'ye kadar en çok yükselecekler</span><span class="en">Fastest-rising skills to 2032</span></h3><p class="cap"><span class="tr">Net artış sıralaması. Şekil 3.6</span><span class="en">Ranked by net increase. Figure 3.6</span></p><ol id="rising" style="padding-left:22px;margin:6px 0"></ol>
+    <p class="small"><span class="tr">İlk ikisinde işverenlerin %82'si ve %80'i artış, yalnızca %5'i düşüş bekliyor. Yapay zekâ okuryazarlığı her bölgede en az 70 puan net artış gösteriyor.</span><span class="en">82% and 80% of employers expect the top two to grow, only 5% expect a decline. AI literacy shows a net increase of at least 70 points in every region.</span></p></div>
+   <div class="box"><h3><span class="tr">Programlama tartışması</span><span class="en">The programming debate</span></h3>
+    <div class="figs"><div class="d"><b><span class="tr">%17 → %13</span><span class="en">17% → 13%</span></b><span class="tr">programlamayı temel beceri sayanlar</span><span class="en">rate programming a core skill</span></div><div class="d"><b><span class="tr">%24</span><span class="en">24%</span></b><span class="tr">kullanımının azalacağını bekleyenler</span><span class="en">expect its use to fall</span></div></div>
+    <p class="small"><span class="tr">Coursera verisinde de programlamanın öğrenme saatlerindeki payı düşüyor, yapay zekâ okuryazarlığınınki 2023'ten bu yana 17 katına kadar çıktı. Yine de programlama, öğrenme saatlerinde hâlâ ikinci büyük kategori.</span><span class="en">On Coursera, programming's share of learning hours is falling while AI literacy's has grown up to 17-fold since 2023. Programming is still the second-largest category of learning time.</span></p>
+    <p class="small"><span class="tr"><b>Ne kadar sürede öğrenilir?</b> Yapay zekâ okuryazarlığında başlangıç seviyesi yaklaşık 7 saat, ileri seviye 20 saat. Uygulamalı yapay zekâ, otomasyon ve veri becerisinde başlangıç için yaklaşık 136 saat gerekiyor.</span><span class="en"><b>How long does it take?</b> About 7 hours to reach beginner level in AI literacy and 20 for advanced. Applied AI, automation and data takes about 136 hours to reach beginner level.</span></p></div>
+  </div>
+  <h3 style="margin-top:36px"><span class="tr">2032 beceri haritası</span><span class="en">The 2032 skills map</span></h3>
+  <p class="cap"><span class="tr">Bugün ne kadar temel, ne kadar artacak ve ne kadar zor bulunuyor. Şekil 3.13</span><span class="en">How core today, how fast rising, how hard to hire. Figure 3.13</span></p>
+  <div class="quad" id="quad"></div>
+  <div class="call"><p><span class="tr"><b>Bulması en zor beceriler:</b> yapay zekâ becerileri (işverenlerin %33'ü), ardından yaratıcı düşünme, siber güvenlik, liderlik ve analitik düşünme. Workhuman'ın 1,3 milyon takdir mesajında en yüksek ödülü alan beceri ise <b>liderlik</b>: şirket büyüklüğünden bağımsız %13–25 prim.</span><span class="en"><b>Hardest to hire:</b> AI skills (33% of employers), then creative thinking, cybersecurity, leadership and analytical thinking. In 1.3 million Workhuman recognition messages, <b>leadership</b> earns the highest reward: a 13–25% premium regardless of company size.</span></p></div>
+ </div>
+</section>
+<style>
+.quad{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:8px}
+.quad div{background:var(--soft);border-radius:10px;padding:16px;border-top:4px solid var(--c)}
+.quad h4{font-size:18px}.quad p{font-size:14px;margin:6px 0 0}
+@media(max-width:980px){.quad{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.quad{grid-template-columns:minmax(0,1fr)}}
+</style>
+
+<section class="band ch" id="egitim" data-tr="Eğitim" data-en="Training">
+ <div class="wrap">
+  <div class="ch-h"><div class="ch-n"><b><span class="tr">Bölüm 3.6</span><span class="en">Chapter 3.6</span></b><span class="tr">Rapor s. 57–63</span><span class="en">Report pp. 57–63</span></div>
+   <div><h2><span class="tr">Her 100 çalışandan 14'ü ihtiyaç duyduğu eğitimi almayacak</span><span class="en">14 in every 100 workers will miss the training they need</span></h2>
+   <p class="take"><span class="tr">Eğitimi tamamlayan çalışan payı istikrarla artıyor (2023'te %41, 2025'te %50, 2027'de %59). Ama ihtiyaç daha hızlı büyüyor.</span><span class="en">The share of workers completing training keeps rising (41% in 2023, 50% in 2025, 59% in 2027). But need is growing faster.</span></p></div></div>
+  <div class="grid2" style="margin-top:0">
+   <div class="box"><h3><span class="tr">Temsili 100 çalışan, 2032'ye kadar</span><span class="en">A representative 100 workers, to 2032</span></h3>
+    <div class="waf h" id="hundred" style="grid-template-columns:repeat(20,minmax(0,1fr));max-width:520px;margin-top:12px" role="img" aria-label="36 / 31 / 19 / 14"></div>
+    <div class="leg" style="margin-top:12px"><span><i style="background:var(--grey)"></i><span class="tr">Eğitim gerekmiyor: 36</span><span class="en">No training needed: 36</span></span><span><i style="background:var(--blue)"></i><span class="tr">Görevinde gelişecek: 31</span><span class="en">Upskilled in role: 31</span></span><span><i style="background:var(--violet)"></i><span class="tr">Yeniden eğitilip başka role: 19</span><span class="en">Reskilled and redeployed: 19</span></span><span><i style="background:var(--red)"></i><span class="tr">Eğitim alamayacak: 14</span><span class="en">Unlikely to be trained: 14</span></span></div>
+    <p class="small"><span class="tr">2025'te eğitime ihtiyacı olmayanlar 41, eğitim alamayacak olanlar 11 kişiydi. Şekil 3.15.</span><span class="en">In 2025, 41 needed no training and 11 were unlikely to get it. Figure 3.15.</span></p></div>
+   <div class="box"><h3><span class="tr">Eğitim ne zaman kendini amorti eder?</span><span class="en">When does training pay off?</span></h3><p class="cap"><span class="tr">İşverenlerin beklediği süre. Şekil 3.17</span><span class="en">Time employers expect. Figure 3.17</span></p><div class="bars" id="roi"></div>
+    <p class="small"><span class="tr">İşverenlerin %54'ü en az 6 ay bekliyor; yalnızca %14'ü üç ay içinde geri dönüş görüyor.</span><span class="en">54% expect it to take at least six months; only 14% see a return within three months.</span></p></div>
+  </div>
+  <div class="grid2">
+   <div class="call" style="margin:0"><p><span class="tr"><b>BetterUp:</b> beceri gelişimini en net bozan etken tükenmişlik. Aidiyet duygusu, öğrenmeye ayrılan zaman ve meslektaşlar arası destek ise gelişimi artırıyor.</span><span class="en"><b>BetterUp:</b> burnout is the clearest drag on skill development. Belonging, dedicated learning time and peer support all help.</span></p></div>
+   <div class="call r" style="margin:0"><p><span class="tr"><b>Indeed:</b> ABD ilanlarında eğitim vaat edenlerin payı 2018'den bu yana iki katından fazla arttı (%3,2 → %8). Ama yapay zekâya en açık mesleklerde bu pay yalnızca %4 civarında.</span><span class="en"><b>Indeed:</b> the share of US postings offering training more than doubled since 2018 (3.2% → 8%). Yet in the most AI-exposed occupations it is only about 4%.</span></p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band ch" id="gecis" data-tr="Geçişler" data-en="Transitions">
+ <div class="wrap">
+  <div class="ch-h"><div class="ch-n"><b><span class="tr">Bölüm 4 · yeni</span><span class="en">Chapter 4 · new</span></b><span class="tr">Rapor s. 64–78</span><span class="en">Report pp. 64–78</span></div>
+   <div><h2><span class="tr">Küçülen işten büyüyen işe giden yol çoğu zaman meslek değiştirmekten geçiyor</span><span class="en">The road from a shrinking job to a growing one often means changing fields</span></h2>
+   <p class="take"><span class="tr">Raporun bu baskıda eklenen bölümü. Büyüyen işler daha fazla ve daha çeşitli beceri istiyor; küçülen işlere en çok benzeyen işler de genelde küçülüyor.</span><span class="en">New in this edition. Growing jobs need more skills and a wider mix of them, and the roles closest to shrinking jobs tend to be shrinking too.</span></p></div></div>
+  <div class="figs">
+   <div><b>13 <span class="mute" style="font-size:.6em">vs</span> 8</b><span class="tr">büyüyen ve küçülen tipik bir işte "önemli" beceri sayısı</span><span class="en">"important" skills in a typical growing vs declining job</span></div>
+   <div><b><span class="tr">%50+ / %14</span><span class="en">50%+ / 14%</span></b><span class="tr">3+ beceri ailesini birleştiren büyüyen / küçülen iş payı</span><span class="en">of growing / declining jobs combine 3+ skill groups</span></div>
+   <div class="d"><b><span class="tr">%44</span><span class="en">44%</span></b><span class="tr">küçülen işe en yakın işlerden yine küçülenler</span><span class="en">of the closest roles to declining jobs also decline</span></div>
+   <div><b><span class="tr">10'da 6</span><span class="en">6 in 10</span></b><span class="tr">geçişin başka meslek ailesine taşıması</span><span class="en">transitions cross into another job family</span></div>
+  </div>
+  <div class="grid2">
+   <div class="box"><h3><span class="tr">Büyüyen işleri ayıran beceriler</span><span class="en">Skills that set growing jobs apart</span></h3><p class="cap"><span class="tr">Becerinin "önemli" sayıldığı iş payı. Şekil 4.3</span><span class="en">Share of jobs where the skill is rated important. Figure 4.3</span></p>
+    <div id="gap"></div>
+    <p class="small"><span class="tr">Çeviklik, motivasyon, empati, detaycılık, iletişim, iş birliği ve iş etiği her iki grupta da işlerin %80'inden fazlasında önemli. Bunlar ayırt edici değil, giriş bileti.</span><span class="en">Agility, motivation, empathy, dependability, communication, collaboration and ethics matter in over 80% of both groups. They are the entry ticket, not the differentiator.</span></p></div>
+   <div class="box"><h3><span class="tr">Üç tür küçülen iş</span><span class="en">Three kinds of declining job</span></h3>
+    <table class="stack"><thead><tr><th><span class="tr">Tür</span><span class="en">Type</span></th><th><span class="tr">Anlamı</span><span class="en">Meaning</span></th><th><span class="tr">Örnek</span><span class="en">Example</span></th></tr></thead><tbody>
+     <tr><td data-l="·"><b style="color:var(--blue)"><span class="tr">Açık yol</span><span class="en">Clear</span></b></td><td data-l="·"><span class="tr">Çok benzer, hızlı büyüyen bir iş var</span><span class="en">A close, fast-growing role exists</span></td><td data-l="·"><span class="tr">Web geliştirici → full stack mühendis</span><span class="en">Web developer → full stack engineer</span></td></tr>
+     <tr><td data-l="·"><b style="color:var(--violet)"><span class="tr">Zorlu yol</span><span class="en">Stretch</span></b></td><td data-l="·"><span class="tr">Seçenek var ama uzak ya da yavaş büyüyor</span><span class="en">Options exist but are distant or slower</span></td><td data-l="·"><span class="tr">Yönetici asistanı, muhasebeci</span><span class="en">Executive assistant, accountant</span></td></tr>
+     <tr><td data-l="·"><b style="color:var(--red)"><span class="tr">Dar yol</span><span class="en">Limited</span></b></td><td data-l="·"><span class="tr">İlgili büyüyen iş neredeyse yok</span><span class="en">Almost no related growing role</span></td><td data-l="·"><span class="tr">Kasiyer, posta çalışanı, veri girişi</span><span class="en">Cashier, postal worker, data entry</span></td></tr>
+    </tbody></table>
+    <p class="small"><span class="tr">Dar yoldaki işler ortalama %18, diğerleri %11 küçülüyor. İyi haber: beceri ihtiyaçları değiştikçe küçülen→büyüyen geçişlerinin %38'i kolaylaşıyor, %30'u zorlaşıyor. Yine de yolların %96'sı en az bir yeni beceri istiyor; en sık eksikler matematik ve istatistik (%38), mentorluk (%34), kalite ve risk yönetimi (%33).</span><span class="en">Limited-pathway roles shrink by 18% on average, others by 11%. The good news: as skill needs shift, 38% of declining→growing pathways converge and 30% diverge. Still, 96% require at least one new skill; the most common gaps are maths and statistics (38%), mentoring (34%), quality and risk management (33%).</span></p></div>
+  </div>
+  <div class="call"><p><span class="tr"><b>LinkedIn:</b> başka sektörden işe alınanların payı 2022'de %30,4'ten 2025'te %26'ya düştü. Oysa başvuruların %74'ü başka sektördeki işlere yapılıyor.</span><span class="en"><b>LinkedIn:</b> hires from another industry fell from 30.4% in 2022 to 26% in 2025, even though 74% of applications target a different industry.</span></p></div>
+ </div>
+</section>
+
+<section class="band ch" id="isveren" data-tr="İşverenler" data-en="Employers">
+ <div class="wrap">
+  <div class="ch-h"><div class="ch-n"><b><span class="tr">Bölüm 5.1–5.2</span><span class="en">Chapter 5.1–5.2</span></b><span class="tr">Rapor s. 79–90</span><span class="en">Report pp. 79–90</span></div>
+   <div><h2><span class="tr">İşverenler kadroyu değil, işin kendisini yeniden tasarlayacak</span><span class="en">Employers will redesign the work, not just the headcount</span></h2>
+   <p class="take"><span class="tr">İşverenlerin %95'inden fazlası insan kaynağını dönüşümün önünde engel görüyor; yaklaşık 10'da 7'si bu engeli yüksek önemde buluyor. Cevapları işten çıkarmaktan çok iç dönüşüm.</span><span class="en">Over 95% of employers see talent as a barrier to transformation; about 7 in 10 rate it as highly important. Their answer is internal change more than layoffs.</span></p></div></div>
+  <div class="grid2" style="margin-top:0">
+   <div class="box"><h3><span class="tr">İş gücü stratejileri</span><span class="en">Workforce strategies</span></h3><p class="cap"><span class="tr">Planlayan işveren payı. Şekil 5.3</span><span class="en">Share of employers planning each. Figure 5.3</span></p>
+    <div class="leg"><span><i style="background:var(--blue)"></i><span class="tr">Yeniden görevlendirme</span><span class="en">Redeployment</span></span><span><i style="background:var(--teal)"></i><span class="tr">Büyüme</span><span class="en">Expansion</span></span><span><i style="background:var(--red)"></i><span class="tr">Küçülme</span><span class="en">Contraction</span></span></div><div class="bars" id="strat"></div></div>
+   <div class="box"><h3><span class="tr">İşe alımda beceri nasıl ölçülecek</span><span class="en">How skills will be assessed in hiring</span></h3><p class="cap"><span class="tr">En önemli üç yöntem arasında sayan işveren payı. Şekil 5.8</span><span class="en">Share ranking it among the top three methods. Figure 5.8</span></p><div class="bars" id="assess"></div>
+    <p class="small"><span class="tr">Diploma: 2023'te %45, 2025'te %43, 2027'de <b>%23</b>. Çıraklık programları %20 ile 2023 seviyesine döndü.</span><span class="en">Degrees: 45% in 2023, 43% in 2025, <b>23%</b> in 2027. Apprenticeships are back at their 2023 level of 20%.</span></p></div>
+  </div>
+  <div class="grid2">
+   <div class="box"><h3><span class="tr">Önemi artan yetenek havuzları</span><span class="en">Talent pools rising in importance</span></h3><p class="cap"><span class="tr">Şekil 5.7 · Sadece %12'si geleneksel kanalların yeteceğini düşünüyor</span><span class="en">Figure 5.7 · only 12% think traditional pipelines will suffice</span></p><div class="bars" id="pools"></div></div>
+   <div class="box"><h3><span class="tr">İşveren ve çalışan aynı şeyi istemiyor</span><span class="en">Employers and employees want different things</span></h3><p class="cap"><span class="tr">Yetenek çekme ve tutma uygulamalarında sıra. ADP, 37 ülkede 39 bin çalışan</span><span class="en">Rank of talent practices. ADP, 39,000 workers in 37 countries</span></p>
+    <table><thead><tr><th><span class="tr">Uygulama</span><span class="en">Practice</span></th><th class="n"><span class="tr">Çalışan</span><span class="en">Employees</span></th><th class="n"><span class="tr">İşveren</span><span class="en">Employers</span></th></tr></thead><tbody id="ranks"></tbody></table>
+    <p class="small"><span class="tr">Çalışanlar maaş ve çalışma saatine, işverenler uzun vadeli gelişime bakıyor. Uzaktan çalışmada iki taraf tam hizalı.</span><span class="en">Employees prioritise pay and working hours; employers prioritise long-term development. On remote work they agree exactly.</span></p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band ch" id="yz" data-tr="Yapay zekâ" data-en="AI at work">
+ <div class="wrap">
+  <div class="ch-h"><div class="ch-n"><b><span class="tr">Bölüm 5.3</span><span class="en">Chapter 5.3</span></b><span class="tr">Rapor s. 91–100</span><span class="en">Report pp. 91–100</span></div>
+   <div><h2><span class="tr">Yapay zekâ rollerin %79'una girecek, çoğunlukla insanı güçlendirerek</span><span class="en">AI will reach 79% of roles, mostly by augmenting people</span></h2>
+   <p class="take"><span class="tr">İşverenler 2032'ye kadar rollerin büyük kısmında olgun bir yapay zekâ kullanımı bekliyor. Büyüyen rollerde destek modeli, küçülen rollerde uçtan uca otomasyon ağır basıyor.</span><span class="en">Employers expect mature AI deployment in most roles by 2032. Augmentation dominates in growing roles; end-to-end automation in declining ones.</span></p></div></div>
+  <div id="deploy"></div><div class="leg" id="deployleg" style="margin-top:12px"></div>
+  <p class="small"><span class="tr">Büyüyen rollerin %44'ü destek modeliyle, küçülen rollerin %48'i otomasyonla eşleşiyor. Endüstri mühendisleri "iş akışı düzeyinde destek" örneği; yazılım test uzmanları ve web geliştiriciler "insan müdahalesi sınırlı otomasyon" grubunda. Şekil 5.11.</span><span class="en">44% of growing roles map to augmentation, 48% of declining roles to automation. Industrial engineers are cited as workflow-level augmentation; software testers and web developers as automation with limited human intervention. Figure 5.11.</span></p>
+  <div class="grid2">
+   <div class="box"><h3><span class="tr">Yapay zekânın getireceği yeni görevler</span><span class="en">New tasks AI will bring</span></h3><p class="cap"><span class="tr">İşverenlerin serbest yanıtları, %. Tablo 5.1</span><span class="en">Employers' open answers, %. Table 5.1</span></p><div class="bars" id="tasks"></div>
+    <p class="small"><span class="tr">En büyük alt görev: yapay zekâ analizini yorumlayıp karar vermek (%30). Ardından ajanları tanımlamak ve denetlemek (%28), kişiye özel ürünler (%19), çıktıyı doğrulamak (%19).</span><span class="en">The largest single task: interpreting AI analysis and making decisions (30%). Then defining and supervising agents (28%), tailored offerings (19%), and verifying outputs (19%).</span></p></div>
+   <div class="box"><h3><span class="tr">Verimliliği gerçeğe çevirmenin yolları</span><span class="en">How to turn AI into productivity</span></h3><p class="cap"><span class="tr">En büyük potansiyeli gören işveren payı. Şekil 5.13</span><span class="en">Share of employers naming the strategy. Figure 5.13</span></p><div class="bars" id="aistrat"></div></div>
+  </div>
+  <div class="grid2">
+   <div class="box"><h3><span class="tr">İşveren daha iyimser</span><span class="en">Employers are more optimistic</span></h3><div class="bars" id="prodv" style="margin-top:12px"></div><p class="small"><span class="tr">En iyimser beklentiler teknoloji, veri ve mühendislik rollerinde; örnekler arasında endüstri mühendisleri, robotik mühendisleri ve veri analistleri var. ADP verisi, Kutu 5.3.</span><span class="en">The most positive expectations are in tech, data and engineering roles, including industrial engineers, robotics engineers and data analysts. ADP data, Box 5.3.</span></p></div>
+   <div class="box"><h3><span class="tr">Riskler: görülen ve önlem alınan</span><span class="en">Risks: seen versus acted on</span></h3><div class="leg" style="margin-top:10px"><span><i style="background:var(--grey)"></i><span class="tr">Gözlemliyor</span><span class="en">Observing</span></span><span><i style="background:var(--blue)"></i><span class="tr">Önlem alıyor</span><span class="en">Mitigating</span></span></div><div id="risks" class="bars"></div>
+    <p class="small"><span class="tr">En büyük boşluk <b>beceri erimesinde</b>: çalışanların yapay zekâya yaslanıp kendi becerilerini kaybetmesi. Elektrik sektöründe fark %71'e %14.</span><span class="en">The largest gap is <b>skill erosion</b>: workers leaning on AI and losing their own skills. In electricity it is 71% observing vs 14% mitigating.</span></p></div>
+  </div>
+  <div class="call"><p><span class="tr"><b>Handshake:</b> ABD'de özgeçmişinde yapay zekâ becerisi gösteren son sınıf öğrencisi payı 2022 mezunlarında %5, 2026 mezunlarında %14. Çoğu "yapay zekâyla bir şey inşa ettim" diyor (yaklaşık %11).</span><span class="en"><b>Handshake:</b> the share of US graduating seniors showing an AI capability on their résumé rose from 5% (class of 2022) to 14% (class of 2026). Most describe building with AI (about 11%).</span></p></div>
+ </div>
+</section>
+
+<section class="band ch" id="turkiye" data-tr="Türkiye" data-en="Türkiye">
+ <div class="wrap">
+  <div class="ch-h"><div class="ch-n"><b><span class="tr">Profiller</span><span class="en">Profiles</span></b><span class="tr">Rapor s. 217–218</span><span class="en">Report pp. 217–218</span></div>
+   <div><h2><span class="tr">Türkiye büyüme bekliyor, iklim regülasyonunu iki kat önemsiyor</span><span class="en">Türkiye expects growth and weighs climate regulation twice as much</span></h2>
+   <p class="take"><span class="tr">Raporun ikinci yarısı 55 ekonomi ve 28 sektörün profillerinden oluşuyor. Türkiye profili, küresel ortalamayla karşılaştırmalı:</span><span class="en">The second half of the report profiles 55 economies and 28 industries. Here is Türkiye, compared with the global average:</span></p></div></div>
+  <div class="grid2" style="margin-top:0;grid-template-columns:minmax(0,1fr)">
+   <div class="box" style="max-width:860px"><h3>Türkiye</h3><table><thead><tr><th><span class="tr">Gösterge</span><span class="en">Indicator</span></th><th class="n">TR</th><th class="n"><span class="tr">Dünya</span><span class="en">Global</span></th></tr></thead><tbody id="trtab"></tbody></table>
+    <p class="small"><span class="tr">Yapay zekâ ve makine öğrenmesi uzmanlarında net büyüme beklentisi %91 (dünyada %38); veri girişi katiplerinde −%30. Kamu politikasında ilk sırayı devlet destekli yeniden eğitim ve eğitim sisteminin iyileştirilmesi paylaşıyor (ikisi de %45).</span><span class="en">Net growth expected for AI and machine learning specialists is 91% (38% globally); data entry clerks −30%. Government-funded reskilling and better public education share first place among policies (45% each).</span></p></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.eng{background:var(--soft)}
+.ladder{display:grid;gap:6px;margin-top:10px}
+.lr{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 3.2em;gap:12px;align-items:center;font-size:14.5px}
+.lt{position:relative;height:22px}
+.lt::before{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:var(--line)}
+.lt .zone{position:absolute;top:3px;bottom:3px;border-radius:2px}
+.lt .dot{position:absolute;top:50%;width:13px;height:13px;margin:-6.5px 0 0 -6.5px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 3px var(--soft)}
+.lr.dn .dot{background:var(--red)}
+.lr .k{text-align:right;font-variant-numeric:tabular-nums;font-weight:700;color:var(--mute)}
+.lscale{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 3.2em;gap:12px;font-size:12.5px;color:var(--mute)}
+.lscale div{display:flex;justify-content:space-between}
+@media(max-width:560px){.lr,.lscale{grid-template-columns:minmax(0,1fr) 2.8em;gap:2px 10px}.lr .lt,.lscale div{grid-column:1/-1;grid-row:2}.lscale span:first-child{display:none}}
+.disc td:first-child{font-weight:700;white-space:normal;width:12em}
+.five{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:14px}
+@media(max-width:900px){.five{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.five{grid-template-columns:minmax(0,1fr)}}
+.five div{background:var(--bg);border-radius:10px;padding:18px}
+.five h4{font-size:19px;margin-bottom:6px}
+.five p{font-size:14.5px;margin:0}
+.ie{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,44px);background:var(--cover);color:#fff;border-radius:14px;padding:clamp(20px,3vw,36px);margin-top:34px}
+.ie h3{font-size:clamp(24px,2.6vw,32px)}
+.ie p{opacity:.94}.ie b{color:#fff}
+.ie .figs div>span{color:#fff;opacity:.85}
+@media(max-width:820px){.ie{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band ch eng" id="muhendislik" data-tr="Mühendislik" data-en="Engineering">
+ <div class="wrap">
+  <div class="ch-h"><div class="ch-n"><b><span class="tr">Mühendislik için</span><span class="en">For engineers</span></b><span class="tr">Rapor verisinden derlendi</span><span class="en">Compiled from report data</span></div>
+   <div><h2><span class="tr">Unvanında "mühendis" geçen 16 rolün hepsi büyüyen tarafta</span><span class="en">All 16 roles with "engineer" in the title are on the growing side</span></h2>
+   <p class="take"><span class="tr">Ankette yer alan 158 rol net büyüme beklentisine göre sıralandığında, mühendislik rollerinin hepsi büyüyen ve medyanın (%9,2) üstündeki yarıda. Küçülen teknik roller ise tek ve dar bir görev etrafında kurulu olanlar: web geliştirici ve yazılım test uzmanı.</span><span class="en">When the survey's 158 roles are ranked by expected net growth, every engineering role sits in the growing half, above the median (9.2%). The declining technical roles are those built around a single narrow task: web developers and software testers.</span></p></div></div>
+
+  <div class="box"><h3><span class="tr">158 rol içinde mühendislik rollerinin sırası</span><span class="en">Where engineering roles rank among 158</span></h3>
+   <p class="cap"><span class="tr">Şekil 2.2'deki net büyüme sırası (1 = en hızlı büyüyen). Yeşil bölge: medyan üstü; kırmızı bölge: küçülen 28 rol.</span><span class="en">Net-growth order in Figure 2.2 (1 = fastest-growing). Green zone: above median; red zone: the 28 declining roles.</span></p>
+   <div class="lscale"><span></span><div><span>1</span><span><span class="tr">medyan</span><span class="en">median</span></span><span>158</span></div><span></span></div>
+   <div class="ladder" id="ladder"></div>
+   <p class="src"><span class="tr">Sıralama Şekil 2.2'deki rol sırasından okunmuştur; rapor her rol için yüzde vermediğinden yalnızca metinde geçen yüzdeler kullanıldı.</span><span class="en">Ranks are read from the role order in Figure 2.2; percentages are used only where the report states them in the text.</span> · <span class="tr">Görselleştirme: Elifnur Kaya</span><span class="en">Visualisation: Elifnur Kaya</span></p>
+  </div>
+
+  <h3 style="margin-top:40px"><span class="tr">Disiplin disiplin: rapor ne diyor</span><span class="en">Discipline by discipline: what the report says</span></h3>
+  <div style="overflow-x:auto;margin-top:12px"><table class="stack disc"><thead><tr><th><span class="tr">Bölüm</span><span class="en">Discipline</span></th><th><span class="tr">Rapordaki sinyal</span><span class="en">Signal in the report</span></th><th><span class="tr">Öne çıkardığı beceri</span><span class="en">Skills it points to</span></th></tr></thead><tbody id="disc"></tbody></table></div>
+
+  <h3 style="margin-top:40px"><span class="tr">Mühendislik öğrencileri ve yeni mezunlar için altı çıkarım</span><span class="en">Six takeaways for engineering students and new graduates</span></h3>
+  <div class="five" id="five"></div>
+
+  <div class="ie">
+   <div>
+    <h3><span class="tr">Dikkat çeken boşluk: işi yeniden tasarlamak</span><span class="en">The gap worth noticing: redesigning work</span></h3>
+    <p><span class="tr">Raporun sonuç bölümü yeni iş gücü düzeninin merkezine "işin tasarımını yeniden düşünmeyi" koyuyor ve işverenlerin %59'u işleri yeniden yapılandırmayı planlıyor. Ama yapay zekâdan verim almanın en güçlü yolu olarak iş akışlarını ve organizasyonu yeniden tasarlamayı seçenler yalnızca %26.</span><span class="en">The report's conclusion puts "rethinking the design of work" at the centre of a new workforce paradigm, and 59% of employers plan to restructure jobs. Yet only 26% name redesigning workflows and organisation as the strongest way to get productivity from AI.</span></p>
+    <p><span class="tr">İşverenler verimliliği daha çok beceri geliştirmekte (%44), sistem entegrasyonunda (%42) ve görevleri otomatikleştirmekte (%38) arıyor. Oysa rapor, kazancın kalıcı olması için bu yatırımların işin nasıl organize edildiğine yansıması gerektiğini vurguluyor. İşleri ve süreçleri yapay zekâ etrafında yeniden tasarlayabilen mühendisler, planlanan dönüşüm ile bu dönüşümü tasarlama becerisi arasındaki boşluğu dolduracak kişiler.</span><span class="en">Employers look for productivity mainly in building skills (44%), integrating systems (42%) and automating tasks (38%). Yet the report stresses that for gains to last, these investments must translate into how work is organised. Engineers who can redesign jobs and processes around AI are the ones who will fill the gap between the transformation employers plan and the ability to design it.</span></p>
+   </div>
+   <div>
+    <div class="figs">
+     <div><b><span class="tr">%79</span><span class="en">79%</span></b><span class="tr">2032'ye kadar YZ kullanılacak rol payı</span><span class="en">of roles to see AI deployment by 2032</span></div>
+     <div><b><span class="tr">+%43</span><span class="en">+43%</span></b><span class="tr">süreç otomasyonu uzmanları, 2. en hızlı büyüyen rol</span><span class="en">process automation specialists, 2nd fastest-growing role</span></div>
+     <div><b><span class="tr">%59</span><span class="en">59%</span></b><span class="tr">işleri yeniden yapılandırmayı planlayan işveren</span><span class="en">of employers plan to restructure jobs</span></div>
+     <div><b><span class="tr">%26</span><span class="en">26%</span></b><span class="tr">iş akışı tasarımını en güçlü kaldıraç sayan</span><span class="en">see workflow redesign as the top lever</span></div>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+
+<style>
+footer{background:var(--cover);color:#fff;font-size:14.5px}
+footer a{color:#fff}
+footer p{opacity:.92}
+</style>
+<footer class="band">
+ <div class="wrap">
+  <p><span class="tr"><b>Kaynak:</b> World Economic Forum, <a href="https://www.weforum.org/reports/the-future-of-jobs-report-2027/">Future of Jobs Report 2027</a>, Aralık 2026. Rakamların tümü rapordan alınmıştır; sayfa ve şekil numaraları her bölümde belirtildi. Rapordaki ortak veri kaynakları: ADP, BetterUp, Coursera, Handshake, Indeed, LinkedIn, NVIDIA ve Workhuman.</span><span class="en"><b>Source:</b> World Economic Forum, <a href="https://www.weforum.org/reports/the-future-of-jobs-report-2027/">Future of Jobs Report 2027</a>, December 2026. All figures come from the report; page and figure numbers are given in each chapter. Data partners in the report: ADP, BetterUp, Coursera, Handshake, Indeed, LinkedIn, NVIDIA and Workhuman.</span></p>
+  <p><span class="tr">Bu sayfa bağımsız ve gayriresmî bir okuma rehberidir; Dünya Ekonomik Forumu ile bağlantılı değildir.</span><span class="en">This page is an independent, unofficial reader's guide and is not affiliated with the World Economic Forum.</span></p>
+  <p style="margin-top:22px;padding-top:16px;border-top:1px solid rgba(255,255,255,.25)"><span class="tr">Hazırlayan:</span><span class="en">Prepared by</span> <b>Elifnur Kaya</b> · <a href="https://www.linkedin.com/in/elifnuurkaya/">LinkedIn</a> · © 2026</p>
+ </div>
+</footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const T=(tr,en)=>`<span class="tr">${tr}</span><span class="en">${en??tr}</span>`;
+const fmt=(v,l)=>{const a=Math.abs(v);return l==='tr'?String(a).replace('.',','):String(a)};
+const P=(v,sign)=>{const s=sign?(v>0?'+':v<0?'−':''):'';return T(`${s}%${fmt(v,'tr')}`,`${s}${fmt(v,'en')}%`)};
+const M=(v,sign)=>{const s=sign?(v>0?'+':v<0?'−':''):'';return T(`${s}${fmt(v,'tr')} mn`,`${s}${fmt(v,'en')}m`)};
+
+/* cover waffle + 100 workers */
+{const c=[];for(let i=0;i<148;i++)c.push(i<13?'<i class="d"></i>':'<i></i>');for(let i=0;i<22;i++)c.push('<i class="n"></i>');$('waffle').innerHTML=c.join('');}
+{const c=[];[[36,'var(--grey)'],[31,'var(--blue)'],[19,'var(--violet)'],[14,'var(--red)']].forEach(([n,col])=>{for(let i=0;i<n;i++)c.push(`<i style="background:${col};aspect-ratio:1;border-radius:2px;display:block"></i>`)});$('hundred').innerHTML=c.join('');}
+
+/* rows: [label html, value, colour, highlight, tag html] */
+const bars=(id,rows,max,f=P,sign)=>{$(id).innerHTML=rows.map(r=>`<div class="br${r[3]?' hl':''}"><span class="t">${r[0]}${r[4]||''}</span><span class="b"><i style="width:${(Math.abs(r[1])/max*100).toFixed(1)}%;background:${r[2]||'var(--blue)'}"></i></span><span class="v">${f(r[1],sign)}</span></div>`).join('')};
+
+/* chapter 1 */
+const F={t:[T('Teknoloji','Technology'),'var(--blue)'],g:[T('Jeopolitik ve jeoekonomi','Geopolitics and geoeconomics'),'var(--red)'],d:[T('Demografi','Demographics'),'var(--violet)'],m:[T('Makroekonomi','Macroeconomy'),'var(--grey)'],c:[T('İklim ve enerji','Climate and energy'),'var(--teal)']};
+$('famleg').innerHTML=Object.values(F).map(f=>`<span><i style="background:${f[1]}"></i>${f[0]}</span>`).join('');
+const TR=[['Üretken ve ajan tabanlı yapay zekâ','Generative and agentic AI',60,'t',93],['Dijital altyapı ve erişim','Digital infrastructure and access',39,'t',95],['Siber güvenlik ve dijital güven','Cybersecurity and digital trust',37,'t',89],['Jeopolitik gerilim ve çatışma','Geopolitical tensions and conflict',34,'g',12],['Fiziksel otomasyon, robotik, sensörler','Physical automation, robotics, sensing',32,'t',93],['Yaşlanan çalışma çağı nüfusu','Ageing working-age populations',32,'d',17],['Yüksek faiz ve sermaye maliyeti','Higher interest rates and cost of capital',28,'m',19],['Düşük ya da dengesiz küresel büyüme','Low or uneven global growth',27,'m',11],['Bulut, uç ve hesaplama altyapısı','Cloud, edge and compute',27,'t',93],['Büyüyen genç nüfus','Growing youth populations',24,'d',77],['Artan gümrük vergileri','Rising tariffs',24,'g',13],['İklim uyumu ve enerji regülasyonu','Climate adaptation and energy regulation',23,'c',56],['Yeni enerji teknolojileri','Newer energy technologies',23,'c',94],['Büyük platformların pazar hâkimiyeti','Dominance of large platforms',20,'t',54],['Sanayi politikası ve devlet müdahalesi','Industrial policy and state intervention',18,'g',49],['Sınır ötesi hizmet ticareti','Cross-border trade in services',18,'g',88],['Yarı iletkenler ve ileri hesaplama','Semiconductors and advanced computing',16,'t',96],['Artan göç ve iş gücü hareketliliği','Increasing migration and mobility',16,'d',62],['İhracat kontrolleri','Export controls',16,'g',18],['Öncü teknolojiler (kuantum, uzay…)','Frontier tech (quantum, space…)',15,'t',93],['Gelir farklılaşması ve kutuplaşma','Diverging incomes and polarisation',15,'m',29],['Yabancı yatırım ve teknoloji kısıtları','Foreign investment and tech restrictions',13,'g',22],['Biyoteknoloji ve sağlık teknolojisi','Biotech and health tech',12,'t',89],['Fosil yakıt enerjisi','Fossil-fuel energy',11,'c',69],['Azalan göç ve iş gücü hareketliliği','Decreasing migration and mobility',10,'d',33]];
+let all=false;
+const drawTr=()=>bars('trends',TR.slice(0,all?25:12).map(r=>{const pos=r[4]>=50;const v=pos?r[4]:100-r[4];return[T(r[0],r[1]),r[2],F[r[3]][1],0,`<span class="tag ${pos?'p':'n'}">${pos?T(`olumlu %${v}`,`${v}% positive`):T(`olumsuz %${v}`,`${v}% negative`)}</span>`]}),60);
+drawTr();
+$('trmore').addEventListener('click',e=>{all=!all;drawTr();const b=e.currentTarget;b.setAttribute('aria-expanded',all);b.innerHTML=all?T('İlk 12 trende dön','Show top 12 only'):T('Tüm 25 trendi göster','Show all 25 trends')});
+$('macro').innerHTML=[[T('Küresel büyüme (IMF)','Global growth (IMF)'),P(3.4)],[T('Küresel enflasyon (IMF)','Global inflation (IMF)'),P(4.1)],[T('Küresel işsizlik, 30+ yılın en düşüğü (ILO)','Global unemployment, lowest in 30+ years (ILO)'),P(4.8)],[T('İstihdam artışı, kriz dışı 30 yılın en yavaşı','Employment growth, slowest outside crises in 30 years'),P(1)],[T('Ne eğitimde ne işte olan gençler','Youth not in employment, education or training'),P(20.2)],[T('Çalışmak isteyip iş bulamayanlar','People who want work but cannot access it'),T('400 mn+','400m+')]].map(r=>`<tr><td data-l="·">${r[0]}</td><td class="n" data-l="·">${r[1]}</td></tr>`).join('');
+
+/* chapter 2 */
+bars('fastup',[['Güvenlik yönetimi uzmanları','Security management specialists',44],['Süreç otomasyonu uzmanları','Process automation specialists',43,1],['Yapay zekâ ve makine öğrenmesi uzmanları','AI and machine learning specialists',38],['Nesnelerin interneti uzmanları','Internet of Things specialists',35],['Veri ambarı uzmanları','Data warehousing specialists',35],['Bilgi güvenliği analistleri','Information security analysts',34],['Matematikçi, aktüer, istatistikçi','Mathematicians, actuaries, statisticians',33],['Hemşireler','Nurses',33],['Full stack mühendisler','Full stack engineers',32],['Büyük veri uzmanları','Big data specialists',31],['Yayın teknisyenleri','Broadcasting technicians',29],['Veri analistleri ve bilimcileri','Data analysts and scientists',25]].map(r=>[T(r[0],r[1]),r[2],0,r[3]]),44,P,1);
+bars('fastdn',[['Posta çalışanları','Postal workers',-30],['Veri girişi katipleri','Data entry clerks',-26],['Malzeme kayıt ve stok katipleri','Material-recording and stock clerks',-25],['Web geliştiriciler','Web developers',-22],['Yazılım test uzmanları','Software testers',-16],['Kasiyerler','Cashiers',-16],['Telefonla pazarlama','Telemarketers',-14]].map(r=>[T(r[0],r[1]),r[2],'var(--red)']),44,P,1);
+bars('absup',[['Tarım çalışanları','Agricultural workers',12],['İnşaat zanaat işçileri','Construction trades workers',10],['Hemşireler','Nurses',8],['Bahçıvan ve fidancılar','Gardeners and nursery workers',8],['Yiyecek-içecek servis','Food and beverage serving',7],['Sosyal hizmet ve danışmanlık','Social work and counselling',5],['Sağlık teknisyenleri','Health technicians',4],['Gıda işleme','Food processing',4],['Kişisel bakım','Personal care workers',4],['Balıkçılık ve avcılık','Fishing and hunting',3],['İlkokul ve okul öncesi öğretmenleri','Primary and early-childhood teachers',2]].map(r=>[T(r[0],r[1]),r[2],'var(--teal)']),12,M,1);
+const G=[['Teknoloji','Technology',75,52,23],['Demografi','Demographics',33,11,22],['Jeopolitik','Geopolitics',21,5,16],['İklim ve enerji','Climate and energy',11,1,10],['Makroekonomi','Macroeconomy',10,11,-1],['Tek trende bağlanamayan','Not attributable to one trend',67,48,19]];
+$('groups').innerHTML=`<div class="bars">${G.map(g=>`<div class="br"><span class="t">${T(g[0],g[1])}</span><span style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2px"><span class="b" style="box-shadow:none;background:none"><i style="left:auto;right:0;width:${g[3]/75*100}%;background:var(--red)"></i></span><span class="b" style="box-shadow:none;background:none"><i style="width:${g[2]/75*100}%"></i></span></span><span class="v">${M(g[4],1)}</span></div>`).join('')}</div><div class="leg" style="margin-top:10px"><span><i style="background:var(--red)"></i>${T('Silinen (sola)','Displaced (left)')}</span><span><i style="background:var(--blue)"></i>${T('Yaratılan (sağa)','Created (right)')}</span></div>`;
+
+/* chapter 3 */
+const S={t:'var(--blue)',h:'var(--pink)',b:'var(--grey)',e:'var(--teal)',m:'var(--ochre)'};
+$('skleg').innerHTML=[[T('Teknoloji','Technology'),S.t],[T('İnsan odaklı','Human-centric'),S.h],[T('İş ve yönetim','Business and management'),S.b],[T('Enerji ve kaynak','Energy and resources'),S.e],[T('Üretici (inşa, bakım)','Maker (build, maintain)'),S.m]].map(x=>`<span><i style="background:${x[1]}"></i>${x[0]}</span>`).join('');
+bars('core',[['Yapay zekâ okuryazarlığı','AI literacy',53,'t'],['Yapay zekâ, otomasyon ve veri uygulaması','AI, automation and data application',52,'t'],['Çeviklik, esneklik, dayanıklılık','Agility, flexibility and resilience',46,'h'],['Analitik ve sistem düşüncesi','Analytical and systems thinking',45,'h'],['Yaratıcı düşünme','Creative thinking',42,'h'],['Liderlik ve sosyal etki','Leadership and social influence',39,'h'],['Merak ve yaşam boyu öğrenme','Curiosity and lifelong learning',39,'h'],['İş birliği','Collaboration',39,'h'],['Teknoloji okuryazarlığı (YZ hariç)','Technological literacy (excl. AI)',33,'t'],['Müşteri ve hizmet odaklılık','Customer service orientation',31,'h'],['Programlama','Programming',13,'t'],['İnşa etme ve kurulum','Constructing and installing',6,'m']].map(r=>[T(r[0],r[1]),r[2],S[r[3]]]),60);
+$('rising').innerHTML=[['Yapay zekâ okuryazarlığı','AI literacy'],['Yapay zekâ, otomasyon ve veri uygulaması','AI, automation and data application'],['Siber güvenlik ve ağlar','Cybersecurity and networks'],['Teknoloji okuryazarlığı','Technological literacy'],['Çeviklik, esneklik, dayanıklılık','Agility, flexibility and resilience'],['Yaratıcı düşünme','Creative thinking'],['Analitik ve sistem düşüncesi','Analytical and systems thinking'],['Merak ve yaşam boyu öğrenme','Curiosity and lifelong learning'],['Liderlik ve sosyal etki','Leadership and social influence'],['İş birliği','Collaboration']].map((s,i)=>`<li style="margin:6px 0;${i<4?'color:var(--blue);font-weight:600':''}">${T(s[0],s[1])}</li>`).join('');
+$('quad').innerHTML=[['2032 çekirdeği','Core for 2032','Bugün temel, artacak, bulması zor','Core today, rising, hard to hire','Yapay zekâ okuryazarlığı ve uygulaması, çeviklik, yaratıcı ve analitik düşünme, liderlik, iş birliği, merak; biraz geride siber güvenlik, kalite ve risk yönetimi.','AI literacy and application, agility, creative and analytical thinking, leadership, collaboration, curiosity; a step behind, cybersecurity and quality and risk management.','var(--blue)'],['Yükselenler','Emerging','Az kişi temel sayıyor, talep artacak','Not yet core, demand rising','Otonom sistemlerin uygulanması ve tasarımı, sürdürülebilir kaynak yönetimi.','Autonomous systems application and design, sustainable resource management.','var(--violet)'],['Sabitler','Steady','Yerleşik, çok artmayacak','Embedded, not rising much','Müşteri hizmeti, sözlü ve yazılı iletişim, detaycılık ve güvenilirlik.','Customer service, verbal and written communication, attention to detail.','var(--grey)'],['Odak dışı','Out of focus','Ne bugün kritik ne hızla artacak','Neither critical nor fast-rising','Programlama, yabancı dil, matematik ve istatistik, enerji yönetimi. Önemsiz değiller, bazıları hâlâ zor bulunuyor.','Programming, multilingualism, maths and statistics, energy management. Not unimportant; some are still hard to hire.','var(--line)']].map(q=>`<div style="--c:${q[6]}"><h4>${T(q[0],q[1])}</h4><p class="mute">${T(q[2],q[3])}</p><p>${T(q[4],q[5])}</p></div>`).join('');
+{const host=$('disrupt');const s=document.createElementNS('http://www.w3.org/2000/svg','svg');host.appendChild(s);const D=[[2016,35],[2018,42],[2020,57],[2023,44],[2025,39],[2027,40]];
+const draw=()=>{const W=s.clientWidth,H=s.clientHeight;if(!W)return;const L=38,R=22,Tp=28,B=30;const x=y=>L+(y-2016)/11*(W-L-R),y=v=>Tp+(1-(v-20)/40)*(H-Tp-B);const lab=v=>document.documentElement.dataset.lang==='tr'?'%'+v:v+'%';let g='';[20,40,60].forEach(v=>{g+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${L-6}" y="${y(v)+4}" text-anchor="end" style="fill:var(--mute)">${lab(v)}</text>`});const pts=D.map(d=>`${x(d[0])},${y(d[1])}`).join(' ');g+=`<polygon points="${x(2016)},${y(20)} ${pts} ${x(2027)},${y(20)}" fill="var(--field)"/><polyline points="${pts}" fill="none" stroke="var(--blue)" stroke-width="3" stroke-linejoin="round"/>`;D.forEach((d,i)=>{const skip=W<420&&(i===1||i===3);g+=`<circle cx="${x(d[0])}" cy="${y(d[1])}" r="5" fill="var(--blue)"/>`;if(!skip)g+=`<text x="${x(d[0])}" y="${y(d[1])-12}" text-anchor="middle" font-weight="700">${lab(d[1])}</text><text x="${x(d[0])}" y="${H-8}" text-anchor="middle" style="fill:var(--mute)">${d[0]}</text>`});s.innerHTML=g};
+const roD=new ResizeObserver(draw);roD.observe(s);window.__redraw=draw;}
+
+/* chapter 3.6 */
+bars('roi',[['1 ay içinde','Within 1 month',3],['1–3 ay','1–3 months',11],['3–6 ay','3–6 months',19],['6–12 ay','6–12 months',34,1],['1 yıldan uzun','Over a year',20],['Tahmin edilemiyor','Hard to assess',13,0,'var(--grey)']].map(r=>[T(r[0],r[1]),r[2],r[4],r[3]]),34);
+
+/* chapter 4 */
+$('gap').innerHTML=`<div class="br"><span class="t"><b>${T('Analitik ve sistem düşüncesi','Analytical and systems thinking')}</b></span><span class="b" style="height:16px"><i style="width:76%"></i><i style="width:25%;background:var(--red)"></i></span><span class="v">${T('51 puan','51 pts')}</span></div><p class="small" style="margin:6px 0 12px">${T('Büyüyen işlerin %76\'sında, küçülenlerin %25\'inde önemli: en geniş fark.','Important in 76% of growing jobs vs 25% of declining ones: the widest gap.')}</p>`+[['Yaratıcı düşünme','Creative thinking','+45'],['Merak ve yaşam boyu öğrenme','Curiosity and lifelong learning','+38'],['Müşteri hizmeti','Customer service','−12']].map(g=>`<div class="br"><span class="t">${T(g[0],g[1])}</span><span></span><span class="v" style="color:${g[2][0]==='+'?'var(--blue)':'var(--red)'}">${T(g[2]+' puan',g[2]+' pts')}</span></div>`).join('');
+
+/* chapter 5 */
+bars('strat',[['İşleri yeniden yapılandırmak','Restructure jobs for new tasks',59,'var(--blue)',1],['Küçülen rollerden büyüyenlere kaydırmak','Move staff from declining to growing roles',50,'var(--blue)',1],['Rolleri lokasyonlar arası taşımak','Shift roles across locations',30,'var(--blue)'],['Kadrolu işe alımı artırmak','Hire more permanent staff',25,'var(--teal)'],['Bazı rollerde alımı yavaşlatmak','Slow or freeze hiring in some roles',22,'var(--red)'],['Dış kaynak kullanımını artırmak','Increase outsourcing',20,'var(--teal)'],['Doğal ayrılmalarla küçülmek','Reduce headcount via attrition',18,'var(--red)'],['İşten çıkarma','Downsizing',17,'var(--red)'],['Süreli sözleşmeleri artırmak','More fixed-term contracts',17,'var(--teal)']].map(r=>[T(r[0],r[1]),r[2],r[3],r[4]]),59);
+bars('assess',[['İş deneyiminin değerlendirilmesi','Evaluating work experience',64],['Şirket içi beceri testleri','In-house skills assessments',52],['Profesyonel sertifikalar','Professional certifications',42],['Psikometrik profil','Psychometric profiling',25],['Üniversite diploması','University degree',23,'var(--red)',1],['Çıraklık programı','Apprenticeships',20],['Online kurslar','Online courses',14],['İşe alım firmaları','Staffing or recruitment firms',12]].map(r=>[T(r[0],r[1]),r[2],r[3],r[4]]),64);
+bars('pools',[['Yeni mezunlar ve 25 yaş altı','Early-career talent, under 25',49,1],['Alternatif eğitim yolları','Non-traditional education pathways',35],['Gelişen pazarlardaki yetenek','Talent in emerging markets',30],['Deneyimli, 55 yaş üstü','Experienced, over 55',28],['Uzaktan ve dağıtık ekipler','Remote or distributed workforce',28],['Kadın yetenek','Female talent',27],['Bakım sorumluluğu olanlar','Workers with caregiving needs',19]].map(r=>[T(r[0],r[1]),r[2],0,r[3]]),49);
+$('ranks').innerHTML=[['Daha yüksek maaş','Higher wages',1,4],['Sağlık ve iyi oluş','Health and well-being',2,3],['Çalışma saati politikası','Working hours and overtime',3,7],['Yeniden ve ileri eğitim','Reskilling and upskilling',4,2],['Terfi ve kariyer ilerlemesi','Progression and promotion',5,1],['Uzaktan ve hibrit çalışma','Remote and hybrid work',6,6],['Farklı yetenek havuzları','Diverse talent pools',15,5]].map(r=>`<tr><td>${T(r[0],r[1])}</td><td class="n" style="${r[2]<r[3]?'color:var(--pink);font-weight:700':''}">${r[2]}.</td><td class="n" style="${r[3]<r[2]?'color:var(--blue);font-weight:700':''}">${r[3]}.</td></tr>`).join('');
+
+/* AI */
+const DP=[['Sınırlı ya da belirsiz','Limited or unclear',21,'var(--grey)'],['Görev düzeyinde destek','Task-level augmentation',15,'color-mix(in srgb,var(--blue) 45%,var(--bg))'],['İş akışı düzeyinde destek','Workflow-level augmentation',25,'var(--blue)'],['İnsan denetiminde otomasyon','Automation under human oversight',22,'var(--violet)'],['Müdahalesi sınırlı otomasyon','Automation, limited intervention',16,'var(--red)']];
+$('deploy').innerHTML=`<div style="display:flex;height:46px;border-radius:6px;overflow:hidden">${DP.map(d=>`<div style="width:${d[2]}%;background:${d[3]};display:grid;place-items:center;color:#fff;font:700 14px Inter">${P(d[2])}</div>`).join('')}</div>`;
+$('deployleg').innerHTML=DP.map(d=>`<span><i style="background:${d[3]}"></i>${T(d[0],d[1])}</span>`).join('');
+bars('tasks',[['Kullan: çıktıyı işe dönüştürmek','Exploit: turn AI output into results',44],['Çalıştır: ajanları ve hibrit ekipleri yönetmek','Run: direct agents and hybrid teams',30],['Şekillendir: araçları kurmak, işi yeniden tasarlamak','Shape: build tools, redesign work',28],['Güvence: doğrulamak ve denetlemek','Assure: verify and govern',28]].map(r=>[T(r[0],r[1]),r[2]]),44);
+bars('aistrat',[['Çalışanların YZ becerisini geliştirmek','Build workforce AI skills',44,1],['YZ\'yi kurumsal sistemlere entegre etmek','Integrate AI with enterprise systems',42],['Mevcut görevleri otomatikleştirmek','Automate existing tasks',38],['Veri kalitesi ve yönetişim','Data quality and governance',33],['İş akışlarını yeniden tasarlamak','Redesign workflows and organisation',26,0,'var(--ochre)'],['Liderlik hedeflerini ve KPI\'ları hizalamak','Align leadership, KPIs and incentives',20],['Ürün kalitesini artırmak','Improve product quality',20],['Çalışanları daha değerli işlere kaydırmak','Reallocate workers to higher-value tasks',19],['Yeni ürün ve hizmet','New products and services',15]].map(r=>[T(r[0],r[1]),r[2],r[4],r[3]]),44);
+bars('prodv',[['İşveren: verim artacak','Employers: productivity will rise',71],['Çalışan: verim artacak','Employees: productivity will rise',51,'var(--pink)'],['İşveren: en az %5 artacak','Employers: rise of 5%+','53'],['Çalışan: en az %5 artacak','Employees: rise of 5%+',35,'var(--pink)']].map(r=>[T(r[0],r[1]),+r[2],r[3]]),71);
+$('risks').innerHTML=[['Beceri erimesi','Skill erosion',53,29],['Güvenilmez YZ çıktısı','Unreliable AI outputs',41,43],['Yönetişim boşluğu','Governance gaps',40,41]].map(r=>`<div class="br"><span class="t">${T(r[0],r[1])}</span><span style="display:grid;gap:3px"><span class="b"><i style="width:${r[2]}%;background:var(--grey)"></i></span><span class="b"><i style="width:${r[3]}%"></i></span></span><span class="v small" style="font-weight:600">${P(r[2])}<br>${P(r[3])}</span></div>`).join('');
+
+/* profiles */
+const row=r=>`<tr><td>${T(r[0],r[1])}</td><td class="n"><b>${r[2]}</b></td><td class="n">${r[3]}</td></tr>`;
+$('trtab').innerHTML=[['İş gücü büyümesi bekleyen işveren','Employers expecting workforce growth',P(58),P(49)],['İklim regülasyonunu trend sayan','Cite climate regulation as a trend',P(44),P(23)],['YZ\'yi trend sayan','Cite AI as a trend',P(52),P(60)],['5 yılda değişecek temel beceri','Core skills to change in 5 years',P(42),P(40)],['Yapısal değişecek roller','Roles set to shift structurally',P(17),P(23)],['İK kısıtını yüksek önemde gören','Rate talent constraints as high',P(59),P(71)],['100 kişide eğitim alamayacak','Of 100, unlikely to be trained','12','14']].map(row).join('');
+
+/* engineering ladder */
+const LD=[['Süreç otomasyonu uzmanları','Process automation specialists',2],['Full stack mühendisler','Full stack engineers',9],['Güneş enerjisi mühendisleri','Solar energy engineers',13],['Çevre mühendisleri','Environmental engineers',15],['Robotik mühendisleri','Robotics engineers',17],['Yenilenebilir enerji mühendisleri','Renewable energy engineers',18],['Fintech mühendisleri','Fintech engineers',19],['Veri mühendisleri','Data engineers',20],['Enerji mühendisleri','Energy engineers',23],['DevOps mühendisleri','DevOps engineers',32],['Endüstri mühendisleri','Industrial engineers',34,1],['İnşaat mühendisleri','Civil engineers',35],['Sistem mühendisleri','Systems engineers',36],['Elektrik mühendisleri','Electrical engineers',43],['Kimya mühendisleri','Chemical engineers',56],['Biyomedikal mühendisler','Biomedical engineers',64],['Makine mühendisleri','Mechanical engineers',68],['Yazılım ve uygulama geliştiriciler','Software and app developers',89,0,'n'],['Yazılım test uzmanları','Software testers',150,0,'d'],['Web geliştiriciler','Web developers',155,0,'d']];
+const pos=r=>((r-1)/157*100).toFixed(2);
+$('ladder').innerHTML=LD.map(l=>`<div class="lr${l[4]==='d'?' dn':''}"><span style="${l[3]?'font-weight:700':''}${l[4]?';color:var(--mute)':''}">${T(l[0],l[1])}</span><span class="lt"><span class="zone" style="left:0;width:${pos(79)}%;background:color-mix(in srgb,var(--teal) 12%,transparent)"></span><span class="zone" style="left:${pos(131)}%;right:0;background:color-mix(in srgb,var(--red) 12%,transparent)"></span><span class="dot" style="left:${pos(l[2])}%;${l[4]==='n'?'background:var(--grey)':''}"></span></span><span class="k">${l[2]}.</span></div>`).join('');
+
+const DS=[
+ [['Endüstri','Industrial'],['Endüstri mühendisleri 34., süreç otomasyonu uzmanları 2. (+%43), dijital dönüşüm uzmanları 16., proje yöneticileri 50., lojistik uzmanları 51. (+%14). YZ verim beklentisi en yüksek rollerden; "iş akışı düzeyinde destek".','Industrial engineers rank 34th, process automation specialists 2nd (+43%), digital transformation specialists 16th, project managers 50th, logistics specialists 51st (+14%). Among the highest expected AI productivity gains; "workflow-level augmentation".'],['Analitik ve sistem düşüncesi; kalite ve risk yönetimi; iş akışı tasarımı','Analytical and systems thinking; quality and risk management; workflow redesign']],
+ [['Bilgisayar ve yazılım','Computer and software'],['Full stack +%32 (9.), veri mühendisleri 20., DevOps 32. Ama web geliştiriciler −%22, yazılım test uzmanları −%16 ve en yüksek otomasyon düzeyinde. Bu iki rolün bugün full stack ve fintech mühendisliğine açık yolu var, ancak 2032\'ye doğru bu yollar daralıyor.','Full stack +32% (9th), data engineers 20th, DevOps 32nd. Web developers −22% and software testers −16%, at the highest automation levels. Both have clear paths to full stack and fintech engineering today, but these paths narrow towards 2032.'],['YZ okuryazarlığı ve uygulaması; siber güvenlik; programlamanın tek başına yetmemesi','AI literacy and application; cybersecurity; programming no longer enough on its own']],
+ [['Elektrik ve elektronik','Electrical and electronics'],['Elektrik mühendisleri 43. Elektrik sektöründe yeni enerji teknolojileri ilk trend (%56); enerji ve altyapı yönetimi temel beceri payı %35 (dünyada %7). Veri merkezi elektrik talebi 2025\'te %17, YZ veri merkezlerininki %50 arttı (IEA). Elektronikte fiziksel otomasyon ilk trend (%53).','Electrical engineers rank 43rd. In electricity, newer energy tech is the top trend (56%) and energy and utilities management is core for 35% (7% globally). Data-centre power demand rose 17% in 2025, AI data centres 50% (IEA). In electronics, physical automation leads (53%).'],['Enerji sistemleri okuryazarlığı; YZ ve veri uygulaması; beceri erimesine karşı dikkat (elektrikte fark %71–%14)','Energy systems literacy; AI and data application; guarding against skill erosion (71% vs 14% in electricity)']],
+ [['Makine, mekatronik, otomotiv','Mechanical, mechatronics, automotive'],['Robotik mühendisleri 17., otonom ve elektrikli araç uzmanları ilk 15\'te, makine mühendisleri 68. Makine mühendisleri için işverenlerin henüz net bir 2032 YZ vizyonu yok. Otomotivde beceri değişimi %46 ve işten çıkarma planı %28 (dünyada %17).','Robotics engineers 17th, autonomous and EV specialists in the top 15, mechanical engineers 68th. Employers have no clear 2032 AI vision yet for mechanical engineers. Automotive expects 46% skill change and 28% plan downsizing (17% globally).'],['Otonom sistemlerin uygulanması ve tasarımı (yükselen beceri); robotik ve sensörler','Autonomous systems application and design (emerging skill); robotics and sensing']],
+ [['İnşaat','Civil'],['İnşaat mühendisleri 35.; inşaat zanaat işçileri +10 milyon iş ile sayıca en çok artan ikinci rol. Sektör işverenlerinin %55\'i büyüme bekliyor; inşa etme ve kurulum becerisinde artış bekleyenler %36 (dünyada %22). Sanayi politikası inşaat işlerini büyüten ana jeoekonomik etken.','Civil engineers rank 35th; construction trades add 10 million jobs, the second-largest gain. 55% of sector employers expect growth; 36% expect rising use of constructing and installing (22% globally). Industrial policy is the leading geoeconomic driver of construction jobs.'],['Üretici becerileri; YZ ve veri uygulaması (sektörde ilk sırada); iklim regülasyonu (%40)','Maker skills; AI and data application (top in the sector); climate regulation (40%)']],
+ [['Çevre ve enerji','Environmental and energy'],['Güneş 13., çevre 15., yenilenebilir 18., enerji mühendisleri 23. İklim ve enerji trendleri neredeyse hiç iş kaybettirmeden net 10 milyon iş getiriyor. Enerji ve çevre sistemleri okuryazarlığı, büyüyen ve küçülen işler arasındaki beklenti farkı en büyük beceri.','Solar 13th, environmental 15th, renewable 18th, energy engineers 23rd. Climate and energy trends add a net 10 million jobs with almost no displacement. Energy and environmental systems literacy shows the widest expected gap between growing and declining jobs.'],['Enerji ve çevre sistemleri okuryazarlığı; sürdürülebilir kaynak yönetimi','Energy and environmental systems literacy; sustainable resource management']],
+ [['Kimya ve biyomedikal','Chemical and biomedical'],['Kimya mühendisleri 56., biyomedikal 64. Kimya sektörü liderlik ve analitik düşünmeyi (ikisi de %57) dünyadan çok daha fazla önemsiyor ama eğitimi tamamlayan çalışan payı en düşük sektör (%48). Biyoteknoloji trendi net +4 milyon iş.','Chemical engineers 56th, biomedical 64th. Chemicals rates leadership and analytical thinking far above average (57% each) yet has the lowest training completion of any industry (48%). Biotech adds a net 4 million jobs.'],['Liderlik; analitik düşünme; sürekli eğitim','Leadership; analytical thinking; continuous training']]];
+$('disc').innerHTML=DS.map(d=>`<tr><td data-l="">${T(d[0][0],d[0][1])}</td><td data-l="">${T(d[1][0],d[1][1])}</td><td data-l="" class="small">${T(d[2][0],d[2][1])}</td></tr>`).join('');
+
+$('five').innerHTML=[
+ ['Unvan değil, kapsam','Scope, not title','Büyüyen tipik bir iş 13 önemli beceri istiyor, küçülen 8; büyüyen işlerin yarısından fazlası en az üç beceri ailesini birleştiriyor. Mühendislik bilgisine YZ, iş ve insan becerilerini eklemek gerekiyor.','A typical growing job needs 13 important skills versus 8; over half of growing jobs combine three or more skill groups. Engineering knowledge needs AI, business and human skills on top.'],
+ ['YZ okuryazarlığı artık taban','AI literacy is now the floor','İşverenlerin %82\'si kullanımının artmasını bekliyor ve başlangıç seviyesi yaklaşık 7 saat. Fark yaratan, 136 saatlik uygulamalı katman: YZ\'yi kendi alanında bir problemi çözmek için kullanmak.','82% of employers expect its use to grow, and beginner level takes about 7 hours. What differentiates is the 136-hour applied layer: using AI to solve a problem in your own field.'],
+ ['Matematik hâlâ koz','Maths is still an edge','İşverenler matematik ve istatistiği "odak dışı" sayıyor, ama küçülen→büyüyen geçişlerde en sık eksik beceri o (%38). Mühendisler bu açığı zaten kapatıyor; bunu görünür kılmak gerek.','Employers rate maths and statistics "out of focus", yet it is the most common gap in declining→growing transitions (38%). Engineers already cover it; the task is to make it visible.'],
+ ['Diploma yerine kanıt','Evidence over the diploma','İşe alımda iş deneyimi %64, şirket içi testler %52, sertifikalar %42, diploma %23. Staj, proje ve portföy en güçlü sinyal; yeni mezunlar ise işverenlerin %49\'u için stratejik havuz.','In hiring, work experience counts for 64%, in-house tests 52%, certifications 42%, degrees 23%. Internships, projects and portfolios are the strongest signal; early-career talent is a strategic pool for 49% of employers.'],
+ ['Enerji ve iklim okuryazarlığı','Energy and climate literacy','İklim ve enerji trendleri net 10 milyon iş getiriyor; Türkiye\'de işverenlerin %44\'ü iklim regülasyonunu etkili trend sayıyor (dünyada %23). Her disiplinde ayırt edici.','Climate and energy trends add a net 10 million jobs; in Türkiye 44% of employers cite climate regulation (23% globally). A differentiator in every discipline.'],
+ ['Düşünmeyi devretme','Do not outsource the thinking','Beceri erimesi işverenlerin en çok gözlemleyip en az önlem aldığı risk (%53 gözlemliyor, %29 önlem alıyor). YZ\'yle hızlanmak değerli; mantığı kendin kurabilmek ise mühendisi ayakta tutan şey.','Skill erosion is the risk employers see most and act on least (53% observe, 29% mitigate). Speeding up with AI is valuable; being able to reason it through yourself is what keeps an engineer relevant.']
+].map(f=>`<div><h4>${T(f[0],f[1])}</h4><p>${T(f[2],f[3])}</p></div>`).join('');
+
+/* nav, language, progress */
+const CH=[...document.querySelectorAll('section.ch')];
+$('nav').innerHTML=CH.map(c=>`<button data-go="${c.id}">${T(c.dataset.tr,c.dataset.en)}</button>`).join('');
+$('nav').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;document.getElementById(b.dataset.go).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})});
+const setLang=l=>{const h=document.documentElement;h.dataset.lang=l;h.lang=l;document.title=l==='tr'?'İşlerin Geleceği 2027':'Future of Jobs 2027';['tr','en'].forEach(k=>$('b-'+k).setAttribute('aria-pressed',k===l));try{localStorage.setItem('foj-lang',l)}catch(e){}if(window.__redraw)window.__redraw()};
+document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',()=>{const l=b.dataset.l;setLang(l);try{history.replaceState(null,'','#'+l)}catch(e){location.hash=l}}));
+addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(h==='tr'||h==='en')setLang(h)});
+const MOON='<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>',SUN='<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>';
+const setTheme=t=>{document.documentElement.dataset.theme=t;const d=t==='dark';$('thm-i').innerHTML=d?SUN:MOON;$('thm-t').innerHTML=d?T('Açık','Light'):T('Koyu','Dark');$('thm').setAttribute('aria-pressed',d);try{localStorage.setItem('foj-theme',t)}catch(e){}if(window.__redraw)window.__redraw()};
+$('thm').addEventListener('click',()=>setTheme(document.documentElement.dataset.theme==='dark'?'light':'dark'));
+setTheme(document.documentElement.dataset.theme==='dark'?'dark':'light');
+setLang(document.documentElement.dataset.lang||'tr');
+const bar=$('bar'),btns=[...$('nav').children];
+const onS=()=>{const d=document.documentElement;const p=d.scrollTop/((d.scrollHeight-d.clientHeight)||1);bar.style.width=(Math.min(1,Math.max(0,p))*100)+'%';let cur=-1;CH.forEach((c,i)=>{if(c.getBoundingClientRect().top<120)cur=i});btns.forEach((b,i)=>b.classList.toggle('on',i===cur));if(cur>=0){const b=btns[cur];const n=$('nav');if(b.offsetLeft<n.scrollLeft||b.offsetLeft+b.offsetWidth>n.scrollLeft+n.clientWidth)n.scrollLeft=b.offsetLeft-20}};
+addEventListener('scroll',onS,{passive:true});onS();
+}
+</script>
+</body>
+</html>
